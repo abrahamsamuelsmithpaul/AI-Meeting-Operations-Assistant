@@ -1,0 +1,23 @@
+Daily Scrum
+
+Sam:
+Yesterday I completed the Login API.
+
+Today I'll begin Payment API integration.
+
+Rahul:
+Database migration is still pending.
+
+Manager:
+Rahul, finish database migration by Thursday.
+
+Manager:
+The team has decided to deploy the Login API on Monday.
+
+Everyone agreed to postpone User Profile development to the next sprint.
+
+Manager:
+Testing will officially begin on Friday.
+
+Sam:
+I'll complete Payment API by Monday.

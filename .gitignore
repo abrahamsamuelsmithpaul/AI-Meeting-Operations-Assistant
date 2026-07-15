@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+
+# Output
+output/
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models
+*.bin
+*.gguf

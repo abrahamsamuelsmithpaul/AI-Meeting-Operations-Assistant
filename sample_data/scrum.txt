@@ -1,0 +1,16 @@
+Sprint Daily Scrum
+
+Sam:
+Yesterday I completed the login API.
+
+Today I will start the payment module.
+
+Rahul:
+The database migration is pending.
+
+Priya:
+Testing will begin on Friday.
+
+Manager:
+Let's deploy the login service on Monday.
+Rahul, please complete the migration by Thursday.
